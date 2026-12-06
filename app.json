@@ -10,7 +10,7 @@
       "supportsTablet": true
     },
     "android": {
-      "package": "ca.gbc.comp3074.Macdonald-Simas_Carlos.Assignment2",
+      "package": "ca.gbc.comp3074.MacdonaldSimas_Carlos.Assignment2",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/android-icon-foreground.png",
