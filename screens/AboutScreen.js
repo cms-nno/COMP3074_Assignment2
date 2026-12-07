@@ -8,8 +8,8 @@ export default function AboutScreen({ navigation }) {
         <Text style={styles.label}>Full Name</Text>
         <Text style={styles.value}>Carlos Macdonald-Simas</Text>
 
-        <Text style={styles.label}>101438565</Text>
-        <Text style={styles.value}>101XXXXXX</Text>
+        <Text style={styles.label}>student ID</Text>
+        <Text style={styles.value}>101438565</Text>
       </View>
 
       {/* Second way back to Main (the drawer is the first) */}
